@@ -17,7 +17,7 @@ public class HelloController {
     @GetMapping("/api/hello")
     public Map<String, Object> hello(@RequestParam(defaultValue = "mundo") String name) {
         return Map.of(
-                "message", "Hola, " + name + "!",
+                "message", "Holaaaaaaaaaaa, " + name + "!",
                 "environment", environment,
                 "timestamp", Instant.now().toString());
     }
