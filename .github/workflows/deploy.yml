@@ -13,7 +13,7 @@ env:
   AWS_REGION: us-east-1
   ECR_REPOSITORY: aws-hello-api
   ECS_CLUSTER: hello-cluster
-  ECS_SERVICE: vibrant-service-wlb4iq-service-gr9e9zix 
+  ECS_SERVICE: vibrant-service-wlb4iq-service-gr9e9zix
 
 jobs:
   deploy:
@@ -22,7 +22,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-       - name: Debug OIDC claims
+      - name: Debug OIDC claims
         uses: actions/github-script@v7
         with:
           script: |
